@@ -10,7 +10,7 @@ jobs:
   check_i18n_base:
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
       - name: Run check_i18n_base.yml
         run: |
           python scripts/check_i18n_base.py
